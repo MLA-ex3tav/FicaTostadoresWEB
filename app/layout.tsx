@@ -16,6 +16,7 @@ import TermsConsentBanner from "@/components/TermsConsentBanner";
 import WhatsAppFloatButton from "@/components/WhatsAppFloatButton";
 import WebMcpTools from "@/components/WebMcpTools";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, SITE_NAME, SITE_URL } from "@/lib/seo";
@@ -187,6 +188,7 @@ export default async function RootLayout({
             <StaffGateWatcher />
             <ConstruccionScreen />
           </AppProviders>
+          <Analytics />
         </body>
       </html>
     );
@@ -203,6 +205,7 @@ export default async function RootLayout({
             <PageLoadingBar />
             {children}
           </AppProviders>
+          <Analytics />
         </body>
       </html>
     );
@@ -235,6 +238,7 @@ export default async function RootLayout({
             <StaffGateWatcher />
             <ConstruccionScreen />
           </AppProviders>
+          <Analytics />
         </body>
       </html>
     );
@@ -263,6 +267,7 @@ export default async function RootLayout({
             <WebMcpTools />
           </QuoteSelectionProvider>
         </AppProviders>
+        <Analytics />
       </body>
     </html>
   );
